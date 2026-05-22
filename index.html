@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas - Lista con persistencia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="task-container">
+        <div class="app-header">
+            <h1>* TaskFlow</h1>
+            <p>Persistencia local - Colores por estado</p>
+        </div>
+
+        <div class="add-task-area">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Escribe una nueva tarea..." autocomplete="off">
+                <button id="addTaskBtn" class="btn-add">+ Agregar</button>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="clearCompleteBtn" class="btn-clear-completed"># Borrar Completadas</button>
+            <div class="task-stats" id="statsCounter">
+                0 tareas - 0 pendientes
+            </div>
+        </div>
+
+        <div class="task-list-section">
+            <ul class="task-list" id="taskList">
+                <li class="empty-message">* No hay tareas. Agrega una nueva.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
